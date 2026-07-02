@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ETEAutomicReport>
+    <metadata>
+        <title>ETE Automic - Job Execution Report</title>
+        <generated>2026-07-01</generated>
+        <period>2026-06-01 to 2026-07-01</period>
+        <database>ETE_AUTOMIC</database>
+        <oracleVersion>19.31.0.0.0</oracleVersion>
+    </metadata>
+    
+    <summary>
+        <totalExecutions>92879</totalExecutions>
+        <jobTypes>
+            <jobType>
+                <name>Individual Jobs (JOBS)</name>
+                <executions>68909</executions>
+                <uniqueJobs>20</uniqueJobs>
+                <avgDailyLoad>2224.16</avgDailyLoad>
+            </jobType>
+            <jobType>
+                <name>Ad-hoc Jobs (JOBP)</name>
+                <executions>23970</executions>
+                <uniqueJobs>20</uniqueJobs>
+                <avgDailyLoad>773.23</avgDailyLoad>
+            </jobType>
+            <jobType>
+                <name>Workflows/Reports (REPORT)</name>
+                <executions>20</executions>
+                <uniqueJobs>20</uniqueJobs>
+                <avgDailyLoad>0.65</avgDailyLoad>
+            </jobType>
+        </jobTypes>
+    </summary>
+    
+    <individualJobs type="JOBS">
+        <description>Top 20 Individual Jobs</description>
+        <totalExecutions>68909</totalExecutions>
+        <avgDailyLoad>2224.16</avgDailyLoad>
+        <jobs>
+            <job rank="1">
+                <name>WF_START_STOP_JOB</name>
+                <totalRuns>7758</totalRuns>
+                <avgPerDay>250.26</avgPerDay>
+            </job>
+            <job rank="2">
+                <name>J_CL_PUB_EXPORT_CP_ARCHIVE</name>
+                <totalRuns>3481</totalRuns>
+                <avgPerDay>112.29</avgPerDay>
+            </job>
+            <job rank="3">
+                <name>J_REG_PC_PUB_EXPORT_CP_ARCHIVE</name>
+                <totalRuns>3481</totalRuns>
+                <avgPerDay>112.29</avgPerDay>
+            </job>
+            <job rank="4">
+                <name>J_PROM_PUB_EXPORT_CP_ARCHIVE</name>
+                <totalRuns>3481</totalRuns>
+                <avgPerDay>112.29</avgPerDay>
+            </job>
+            <job rank="5">
+                <name>J_INJECTOR_PRICE_EVENT_SP_A</name>
+                <totalRuns>3454</totalRuns>
+                <avgPerDay>111.42</avgPerDay>
+            </job>
+            <job rank="6">
+                <name>J_CL_PUB_BATCH</name>
+                <totalRuns>3454</totalRuns>
+                <avgPerDay>111.42</avgPerDay>
+            </job>
+            <job rank="7">
+                <name>J_INJECTOR_PRICE_EVENT_CL_A</name>
+                <totalRuns>3452</totalRuns>
+                <avgPerDay>111.35</avgPerDay>
+            </job>
+            <job rank="8">
+                <name>J_REG_PC_PUB_BATCH</name>
+                <totalRuns>3452</totalRuns>
+                <avgPerDay>111.35</avgPerDay>
+            </job>
+            <job rank="9">
+                <name>J_NB_MA_INJECTOR_SP_POST_A</name>
+                <totalRuns>3451</totalRuns>
+                <avgPerDay>111.32</avgPerDay>
+            </job>
+            <job rank="10">
+                <name>J_PROM_PUB_BATCH</name>
+                <totalRuns>3451</totalRuns>
+                <avgPerDay>111.32</avgPerDay>
+            </job>
+            <job rank="11">
+                <name>J_NB_MA_INJECTOR_CL_PRE_A</name>
+                <totalRuns>3451</totalRuns>
+                <avgPerDay>111.32</avgPerDay>
+            </job>
+            <job rank="12">
+                <name>J_INJECTOR_PRICE_EVENT_PC_W</name>
+                <totalRuns>3451</totalRuns>
+                <avgPerDay>111.32</avgPerDay>
+            </job>
+            <job rank="13">
+                <name>J_NEW_ITEMLOC_INTRA_DAY</name>
+                <totalRuns>3451</totalRuns>
+                <avgPerDay>111.32</avgPerDay>
+            </job>
+            <job rank="14">
+                <name>J_NB_MA_INJECTOR_SP_PRE_A</name>
+                <totalRuns>3451</totalRuns>
+                <avgPerDay>111.32</avgPerDay>
+            </job>
+            <job rank="15">
+                <name>J_NB_RPM_PAYLOAD_ARCHIVE</name>
+                <totalRuns>3451</totalRuns>
+                <avgPerDay>111.32</avgPerDay>
+            </job>
+            <job rank="16">
+                <name>J_INJECTOR_PRICE_EVENT_CL_N</name>
+                <totalRuns>3451</totalRuns>
+                <avgPerDay>111.32</avgPerDay>
+            </job>
+            <job rank="17">
+                <name>J_NB_RPM_PAYLOAD_PURGE</name>
+                <totalRuns>3451</totalRuns>
+                <avgPerDay>111.32</avgPerDay>
+            </job>
+            <job rank="18">
+                <name>J_INJECTOR_PRICE_EVENT_SP_N</name>
+                <totalRuns>3451</totalRuns>
+                <avgPerDay>111.32</avgPerDay>
+            </job>
+            <job rank="19">
+                <name>J_PROM_PUB_EXPORT</name>
+                <totalRuns>3451</totalRuns>
+                <avgPerDay>111.32</avgPerDay>
+            </job>
+            <job rank="20">
+                <name>J_NB_MA_INJECTOR_SP_POST_N</name>
+                <totalRuns>3451</totalRuns>
+                <avgPerDay>111.32</avgPerDay>
+            </job>
+        </jobs>
+    </individualJobs>
+    
+    <adhocJobs type="JOBP">
+        <description>Top 20 Ad-hoc Jobs</description>
+        <totalExecutions>23970</totalExecutions>
+        <avgDailyLoad>773.23</avgDailyLoad>
+        <jobs>
+            <job rank="1">
+                <name>WF.SP.NB_INTRA_DAY_EMAIL_DOCUMENTS_TO_ADDTOQ_CHAIN</name>
+                <totalRuns>3577</totalRuns>
+                <avgPerDay>119.23</avgPerDay>
+            </job>
+            <job rank="2">
+                <name>WF.S_RPM_INTRA_DAY</name>
+                <totalRuns>3391</totalRuns>
+                <avgPerDay>109.39</avgPerDay>
+            </job>
+            <job rank="3">
+                <name>WF.RD.DASH_PRICE_CONFLICT</name>
+                <totalRuns>2915</totalRuns>
+                <avgPerDay>94.03</avgPerDay>
+            </job>
+            <job rank="4">
+                <name>WF.RMS.CHECK_AGENT_STATUS</name>
+                <totalRuns>2187</totalRuns>
+                <avgPerDay>70.55</avgPerDay>
+            </job>
+            <job rank="5">
+                <name>WF.NB_ITEM_SHIPPING_RESTRICTION</name>
+                <totalRuns>1866</totalRuns>
+                <avgPerDay>233.25</avgPerDay>
+            </job>
+            <job rank="6">
+                <name>WF.NB_MONITOR_RPM_JOB</name>
+                <totalRuns>1835</totalRuns>
+                <avgPerDay>91.75</avgPerDay>
+            </job>
+            <job rank="7">
+                <name>JOBP.WF.NB_INT_ITEM_GROUPINGS_EXPORT</name>
+                <totalRuns>1617</totalRuns>
+                <avgPerDay>202.13</avgPerDay>
+            </job>
+            <job rank="8">
+                <name>WF.NB_ESCALATE_FAULT</name>
+                <totalRuns>1456</totalRuns>
+                <avgPerDay>46.97</avgPerDay>
+            </job>
+            <job rank="9">
+                <name>RPAS.INFO_ALERT_FLOW</name>
+                <totalRuns>993</totalRuns>
+                <avgPerDay>32.03</avgPerDay>
+            </job>
+            <job rank="10">
+                <name>WF.NB_AUTO_ASN_EXTRACT</name>
+                <totalRuns>877</totalRuns>
+                <avgPerDay>28.29</avgPerDay>
+            </job>
+            <job rank="11">
+                <name>WF_NB_ITUDA_AUTO_UPLD</name>
+                <totalRuns>752</totalRuns>
+                <avgPerDay>24.26</avgPerDay>
+            </job>
+            <job rank="12">
+                <name>WF_NB_ASSIGN_HEART_BASICS</name>
+                <totalRuns>752</totalRuns>
+                <avgPerDay>24.26</avgPerDay>
+            </job>
+            <job rank="13">
+                <name>WF.RD.DASH_DEAL</name>
+                <totalRuns>728</totalRuns>
+                <avgPerDay>23.48</avgPerDay>
+            </job>
+            <job rank="14">
+                <name>WF.NB_ESCALATE_WAIT</name>
+                <totalRuns>728</totalRuns>
+                <avgPerDay>23.48</avgPerDay>
+            </job>
+            <job rank="15">
+                <name>WF.RD.DASH_DEAL_INTRA_DAY</name>
+                <totalRuns>728</totalRuns>
+                <avgPerDay>23.48</avgPerDay>
+            </job>
+            <job rank="16">
+                <name>WF.RD.DASH_MISSING_EAN</name>
+                <totalRuns>687</totalRuns>
+                <avgPerDay>45.80</avgPerDay>
+            </job>
+            <job rank="17">
+                <name>WF.RD.DASH_INTRA_DAY</name>
+                <totalRuns>687</totalRuns>
+                <avgPerDay>45.80</avgPerDay>
+            </job>
+            <job rank="18">
+                <name>WF.RD.DASH_ITEM_REPLEN</name>
+                <totalRuns>686</totalRuns>
+                <avgPerDay>45.73</avgPerDay>
+            </job>
+            <job rank="19">
+                <name>WF.RMS.NB_INTRA_DAY_PO_IN_PURGE_CHAIN</name>
+                <totalRuns>659</totalRuns>
+                <avgPerDay>21.26</avgPerDay>
+            </job>
+            <job rank="20">
+                <name>WF.SP.NB_INTRA_DAY_EMAIL_ORDER_TO_ADDTOQ_CHAIN</name>
+                <totalRuns>659</totalRuns>
+                <avgPerDay>21.26</avgPerDay>
+            </job>
+        </jobs>
+    </adhocJobs>
+    
+    <recommendations>
+        <priority level="1" impact="HIGH">
+            <title>Consolidate Price Injectors</title>
+            <description>Combine 6 price injector jobs into 1 unified job</description>
+            <currentLoad>670</currentLoad>
+            <currentUnit>daily executions</currentUnit>
+            <targetLoad>120</targetLoad>
+            <targetUnit>daily executions</targetUnit>
+            <potentialSavings>550</potentialSavings>
+            <savingsUnit>daily executions (~16,500/month)</savingsUnit>
+        </priority>
+        <priority level="2" impact="MEDIUM">
+            <title>Consolidate Export Jobs</title>
+            <description>Combine 3 export jobs into 1 unified job</description>
+            <currentLoad>336</currentLoad>
+            <currentUnit>daily executions</currentUnit>
+            <targetLoad>130</targetLoad>
+            <targetUnit>daily executions</targetUnit>
+            <potentialSavings>206</potentialSavings>
+            <savingsUnit>daily executions (~6,180/month)</savingsUnit>
+        </priority>
+        <priority level="3" impact="OPERATIONAL">
+            <title>Optimize WF_START_STOP_JOB</title>
+            <description>Review necessity of all 250 daily invocations</description>
+            <currentLoad>250</currentLoad>
+            <currentUnit>daily executions</currentUnit>
+            <potentialSavings>25-50</potentialSavings>
+            <savingsUnit>daily executions (10-20% reduction)</savingsUnit>
+        </priority>
+        <totalMonthly>22700</totalMonthly>
+        <totalMonthlyUnit>executions/month (~22% reduction)</totalMonthlyUnit>
+    </recommendations>
+</ETEAutomicReport>

@@ -1,0 +1,39 @@
+{
+  "servers": {
+    "sql-mom-ete": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "server.py"],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "ORACLE_USER": "RMS",
+        "ORACLE_PASSWORD": "fetyMqlO5OK3D58C4",
+        "ORACLE_DSN": "etepreunormsd01:1531/ETEMOM"
+      }
+    }
+  },
+  "inputs": [
+    {
+      "id": "oraclePassword",
+      "type": "promptString",
+      "description": "Enter Oracle RMS password",
+      "password": true
+    }
+  ]
+}
+
+/*{
+  "servers": {
+    "sql-mom-ete": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "server.py"],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "ORACLE_USER": "YOUR_USERNAME",
+        "ORACLE_PASSWORD": "YOUR_PASSWORD",
+        "ORACLE_DSN": "your-server:port/DATABASE_NAME"
+      }
+    }
+  }
+}

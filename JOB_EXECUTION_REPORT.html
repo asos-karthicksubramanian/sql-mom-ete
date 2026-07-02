@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ETE Automic - Job Execution Report</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            padding: 30px;
+        }
+        
+        h1 {
+            color: #333;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+            margin-bottom: 10px;
+        }
+        
+        .meta {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            color: #667eea;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        table th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        table td {
+            padding: 10px 12px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        table tr:hover {
+            background: #f5f5f5;
+        }
+        
+        table tr:nth-child(even) {
+            background: #fafafa;
+        }
+        
+        .rank {
+            color: #667eea;
+            font-weight: 600;
+            width: 40px;
+        }
+        
+        .number {
+            text-align: right;
+            font-weight: 500;
+        }
+        
+        .summary-table {
+            background: #f0f4ff;
+            font-weight: 600;
+        }
+        
+        .summary-table td {
+            padding: 12px;
+        }
+        
+        .high-volume {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        .high-volume h3 {
+            color: #856404;
+            margin-bottom: 10px;
+        }
+        
+        .high-volume ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .high-volume li {
+            padding: 5px 0;
+            color: #333;
+        }
+        
+        .high-volume li strong {
+            color: #667eea;
+        }
+        
+        .footer {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #666;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 ETE Automic - Job Execution Report</h1>
+        <div class="meta">
+            <strong>Period:</strong> 2026-06-01 to 2026-07-01 | 
+            <strong>Generated:</strong> 2026-07-01 | 
+            <strong>Database:</strong> ETE_AUTOMIC (Oracle 19.31.0.0.0)
+        </div>
+        
+        <!-- INDIVIDUAL JOBS -->
+        <h2>📊 TOP 20 INDIVIDUAL JOBS (JOBS)</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Job Name</th>
+                    <th class="number">Total Runs</th>
+                    <th class="number">Avg/Day</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="rank">1</td>
+                    <td>WF_START_STOP_JOB</td>
+                    <td class="number">7,758</td>
+                    <td class="number">250.26</td>
+                </tr>
+                <tr>
+                    <td class="rank">2</td>
+                    <td>J_CL_PUB_EXPORT_CP_ARCHIVE</td>
+                    <td class="number">3,481</td>
+                    <td class="number">112.29</td>
+                </tr>
+                <tr>
+                    <td class="rank">3</td>
+                    <td>J_REG_PC_PUB_EXPORT_CP_ARCHIVE</td>
+                    <td class="number">3,481</td>
+                    <td class="number">112.29</td>
+                </tr>
+                <tr>
+                    <td class="rank">4</td>
+                    <td>J_PROM_PUB_EXPORT_CP_ARCHIVE</td>
+                    <td class="number">3,481</td>
+                    <td class="number">112.29</td>
+                </tr>
+                <tr>
+                    <td class="rank">5</td>
+                    <td>J_INJECTOR_PRICE_EVENT_SP_A</td>
+                    <td class="number">3,454</td>
+                    <td class="number">111.42</td>
+                </tr>
+                <tr>
+                    <td class="rank">6</td>
+                    <td>J_CL_PUB_BATCH</td>
+                    <td class="number">3,454</td>
+                    <td class="number">111.42</td>
+                </tr>
+                <tr>
+                    <td class="rank">7</td>
+                    <td>J_INJECTOR_PRICE_EVENT_CL_A</td>
+                    <td class="number">3,452</td>
+                    <td class="number">111.35</td>
+                </tr>
+                <tr>
+                    <td class="rank">8</td>
+                    <td>J_REG_PC_PUB_BATCH</td>
+                    <td class="number">3,452</td>
+                    <td class="number">111.35</td>
+                </tr>
+                <tr>
+                    <td class="rank">9</td>
+                    <td>J_NB_MA_INJECTOR_SP_POST_A</td>
+                    <td class="number">3,451</td>
+                    <td class="number">111.32</td>
+                </tr>
+                <tr>
+                    <td class="rank">10</td>
+                    <td>J_PROM_PUB_BATCH</td>
+                    <td class="number">3,451</td>
+                    <td class="number">111.32</td>
+                </tr>
+                <tr>
+                    <td class="rank">11</td>
+                    <td>J_NB_MA_INJECTOR_CL_PRE_A</td>
+                    <td class="number">3,451</td>
+                    <td class="number">111.32</td>
+                </tr>
+                <tr>
+                    <td class="rank">12</td>
+                    <td>J_INJECTOR_PRICE_EVENT_PC_W</td>
+                    <td class="number">3,451</td>
+                    <td class="number">111.32</td>
+                </tr>
+                <tr>
+                    <td class="rank">13</td>
+                    <td>J_NEW_ITEMLOC_INTRA_DAY</td>
+                    <td class="number">3,451</td>
+                    <td class="number">111.32</td>
+                </tr>
+                <tr>
+                    <td class="rank">14</td>
+                    <td>J_NB_MA_INJECTOR_SP_PRE_A</td>
+                    <td class="number">3,451</td>
+                    <td class="number">111.32</td>
+                </tr>
+                <tr>
+                    <td class="rank">15</td>
+                    <td>J_NB_RPM_PAYLOAD_ARCHIVE</td>
+                    <td class="number">3,451</td>
+                    <td class="number">111.32</td>
+                </tr>
+                <tr>
+                    <td class="rank">16</td>
+                    <td>J_INJECTOR_PRICE_EVENT_CL_N</td>
+                    <td class="number">3,451</td>
+                    <td class="number">111.32</td>
+                </tr>
+                <tr>
+                    <td class="rank">17</td>
+                    <td>J_NB_RPM_PAYLOAD_PURGE</td>
+                    <td class="number">3,451</td>
+                    <td class="number">111.32</td>
+                </tr>
+                <tr>
+                    <td class="rank">18</td>
+                    <td>J_INJECTOR_PRICE_EVENT_SP_N</td>
+                    <td class="number">3,451</td>
+                    <td class="number">111.32</td>
+                </tr>
+                <tr>
+                    <td class="rank">19</td>
+                    <td>J_PROM_PUB_EXPORT</td>
+                    <td class="number">3,451</td>
+                    <td class="number">111.32</td>
+                </tr>
+                <tr>
+                    <td class="rank">20</td>
+                    <td>J_NB_MA_INJECTOR_SP_POST_N</td>
+                    <td class="number">3,451</td>
+                    <td class="number">111.32</td>
+                </tr>
+            </tbody>
+        </table>
+        <p><strong>Total:</strong> 68,909 executions | <strong>Avg Daily Load:</strong> 2,224.16</p>
+        
+        <!-- AD-HOC JOBS -->
+        <h2>🔄 TOP 20 AD-HOC JOBS (JOBP)</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Job Name</th>
+                    <th class="number">Total Runs</th>
+                    <th class="number">Avg/Day</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="rank">1</td>
+                    <td>WF.SP.NB_INTRA_DAY_EMAIL_DOCUMENTS_TO_ADDTOQ_CHAIN</td>
+                    <td class="number">3,577</td>
+                    <td class="number">119.23</td>
+                </tr>
+                <tr>
+                    <td class="rank">2</td>
+                    <td>WF.S_RPM_INTRA_DAY</td>
+                    <td class="number">3,391</td>
+                    <td class="number">109.39</td>
+                </tr>
+                <tr>
+                    <td class="rank">3</td>
+                    <td>WF.RD.DASH_PRICE_CONFLICT</td>
+                    <td class="number">2,915</td>
+                    <td class="number">94.03</td>
+                </tr>
+                <tr>
+                    <td class="rank">4</td>
+                    <td>WF.RMS.CHECK_AGENT_STATUS</td>
+                    <td class="number">2,187</td>
+                    <td class="number">70.55</td>
+                </tr>
+                <tr>
+                    <td class="rank">5</td>
+                    <td>WF.NB_ITEM_SHIPPING_RESTRICTION</td>
+                    <td class="number">1,866</td>
+                    <td class="number">233.25</td>
+                </tr>
+                <tr>
+                    <td class="rank">6</td>
+                    <td>WF.NB_MONITOR_RPM_JOB</td>
+                    <td class="number">1,835</td>
+                    <td class="number">91.75</td>
+                </tr>
+                <tr>
+                    <td class="rank">7</td>
+                    <td>JOBP.WF.NB_INT_ITEM_GROUPINGS_EXPORT</td>
+                    <td class="number">1,617</td>
+                    <td class="number">202.13</td>
+                </tr>
+                <tr>
+                    <td class="rank">8</td>
+                    <td>WF.NB_ESCALATE_FAULT</td>
+                    <td class="number">1,456</td>
+                    <td class="number">46.97</td>
+                </tr>
+                <tr>
+                    <td class="rank">9</td>
+                    <td>RPAS.INFO_ALERT_FLOW</td>
+                    <td class="number">993</td>
+                    <td class="number">32.03</td>
+                </tr>
+                <tr>
+                    <td class="rank">10</td>
+                    <td>WF.NB_AUTO_ASN_EXTRACT</td>
+                    <td class="number">877</td>
+                    <td class="number">28.29</td>
+                </tr>
+                <tr>
+                    <td class="rank">11</td>
+                    <td>WF_NB_ITUDA_AUTO_UPLD</td>
+                    <td class="number">752</td>
+                    <td class="number">24.26</td>
+                </tr>
+                <tr>
+                    <td class="rank">12</td>
+                    <td>WF_NB_ASSIGN_HEART_BASICS</td>
+                    <td class="number">752</td>
+                    <td class="number">24.26</td>
+                </tr>
+                <tr>
+                    <td class="rank">13</td>
+                    <td>WF.RD.DASH_DEAL</td>
+                    <td class="number">728</td>
+                    <td class="number">23.48</td>
+                </tr>
+                <tr>
+                    <td class="rank">14</td>
+                    <td>WF.NB_ESCALATE_WAIT</td>
+                    <td class="number">728</td>
+                    <td class="number">23.48</td>
+                </tr>
+                <tr>
+                    <td class="rank">15</td>
+                    <td>WF.RD.DASH_DEAL_INTRA_DAY</td>
+                    <td class="number">728</td>
+                    <td class="number">23.48</td>
+                </tr>
+                <tr>
+                    <td class="rank">16</td>
+                    <td>WF.RD.DASH_MISSING_EAN</td>
+                    <td class="number">687</td>
+                    <td class="number">45.80</td>
+                </tr>
+                <tr>
+                    <td class="rank">17</td>
+                    <td>WF.RD.DASH_INTRA_DAY</td>
+                    <td class="number">687</td>
+                    <td class="number">45.80</td>
+                </tr>
+                <tr>
+                    <td class="rank">18</td>
+                    <td>WF.RD.DASH_ITEM_REPLEN</td>
+                    <td class="number">686</td>
+                    <td class="number">45.73</td>
+                </tr>
+                <tr>
+                    <td class="rank">19</td>
+                    <td>WF.RMS.NB_INTRA_DAY_PO_IN_PURGE_CHAIN</td>
+                    <td class="number">659</td>
+                    <td class="number">21.26</td>
+                </tr>
+                <tr>
+                    <td class="rank">20</td>
+                    <td>WF.SP.NB_INTRA_DAY_EMAIL_ORDER_TO_ADDTOQ_CHAIN</td>
+                    <td class="number">659</td>
+                    <td class="number">21.26</td>
+                </tr>
+            </tbody>
+        </table>
+        <p><strong>Total:</strong> 23,970 executions | <strong>Avg Daily Load:</strong> 773.23</p>
+        
+        <!-- SUMMARY TABLE -->
+        <h2>📈 CONSOLIDATED SUMMARY</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Type</th>
+                    <th class="number">Total Runs</th>
+                    <th class="number">Unique Jobs</th>
+                    <th class="number">Avg Daily Load</th>
+                    <th class="number">Avg Run/Job</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>JOBS</strong></td>
+                    <td class="number">68,909</td>
+                    <td class="number">20</td>
+                    <td class="number">2,224.16</td>
+                    <td class="number">3,445.45</td>
+                </tr>
+                <tr>
+                    <td><strong>JOBP</strong></td>
+                    <td class="number">23,970</td>
+                    <td class="number">20</td>
+                    <td class="number">773.23</td>
+                    <td class="number">1,198.50</td>
+                </tr>
+                <tr class="summary-table">
+                    <td><strong>GRAND TOTAL</strong></td>
+                    <td class="number"><strong>92,879</strong></td>
+                    <td class="number"><strong>40</strong></td>
+                    <td class="number"><strong>2,997.39</strong></td>
+                    <td class="number"><strong>2,321.98</strong></td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <!-- HIGH VOLUME JOBS -->
+        <div class="high-volume">
+            <h3>⚡ High Volume Jobs (100+ Runs/Day)</h3>
+            <ul>
+                <li><strong>WF_START_STOP_JOB:</strong> 250.26/day</li>
+                <li><strong>J_CL_PUB_EXPORT_CP_ARCHIVE:</strong> 112.29/day</li>
+                <li><strong>J_REG_PC_PUB_EXPORT_CP_ARCHIVE:</strong> 112.29/day</li>
+                <li><strong>J_PROM_PUB_EXPORT_CP_ARCHIVE:</strong> 112.29/day</li>
+                <li><strong>J_INJECTOR_PRICE_EVENT_SP_A:</strong> 111.42/day</li>
+                <li><strong>J_CL_PUB_BATCH:</strong> 111.42/day</li>
+                <li><strong>J_INJECTOR_PRICE_EVENT_CL_A:</strong> 111.35/day</li>
+                <li><strong>J_REG_PC_PUB_BATCH:</strong> 111.35/day</li>
+                <li><strong>WF.SP.NB_INTRA_DAY_EMAIL_DOCUMENTS_TO_ADDTOQ_CHAIN:</strong> 119.23/day</li>
+                <li><strong>WF.S_RPM_INTRA_DAY:</strong> 109.39/day</li>
+            </ul>
+        </div>
+        
+        <div class="footer">
+            Generated: 2026-07-01 | Database: ETE_AUTOMIC (Oracle 19.31.0.0.0) | Period: Last 30 Days
+        </div>
+    </div>
+</body>
+</html>
